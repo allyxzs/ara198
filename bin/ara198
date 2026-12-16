@@ -1,0 +1,5 @@
+#!/bin/sh
+# Lançador do ARA 198 — Python 3, só biblioteca padrão.
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+PYTHONPATH="$ROOT/src" exec python3 -m carreira_tech "$@"
